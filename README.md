@@ -1,3 +1,16 @@
-# Trabalho-Algoritmos-Ordenacao
-Trabalho desenvolvido para a matéria de Algoritmos e Programação II, com o objetivo de praticar os conceitos de Algoritmos de Ordenação em registros específicos.
-Para compilar o arquivo é necessário utilizar um compilador GCC ou G++ e após isso executar o arquivo gerado pela compilação.
+# Algoritmos de ordenação
+
+![C++](https://img.shields.io/badge/C++-informational?style=flat-square)
+
+Trabalho de **Algoritmos e Programação II** (UFMS) para praticar algoritmos de ordenação aplicados a registros.
+
+## Como executar
+```bash
+g++ trabalho.cpp -o trabalho
+./trabalho
+```
+
+---
+
+Feito por **Gabriel Cardoso** · [LinkedIn](https://www.linkedin.com/in/gabriel-cardoso-b970a71a2)
+
